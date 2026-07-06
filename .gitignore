@@ -6,8 +6,12 @@
 **/__pycache__/
 *.pyc
 
-# macOS
-.DS_Store
+# Node.js
+node_modules/
 
-# Windows
+# Logs
+*.log
+
+# OS files
+.DS_Store
 Thumbs.db
