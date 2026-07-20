@@ -17,7 +17,7 @@ function printObjectProperties() {
 
 // array only.
 // reuse every time.
-function instagramUsersArray() {
+function getInstagramUsers() {
   const instagramUsers = [
     {
       username: "samir.alam_",
@@ -53,16 +53,12 @@ function instagramUsersArray() {
 }
 
 function printUsersForIn() {
-  const instagramUsers = instagramUsersArray();
+  const instagramUsers = getInstagramUsers();
 
   for (const key in instagramUsers) {
     // console.log(key);
 
     const currentUsername = instagramUsers[key].username;
-
-    // how to print value?
-    // const valueElement = instagramUsers[key].value;
-
     console.log(currentUsername);
   }
 }
@@ -70,18 +66,58 @@ function printUsersForIn() {
 // for-of() function.
 // use for array only.
 function printUsersForOf() {
-  const instagramUsers = instagramUsersArray();
+  const instagramUsers = getInstagramUsers();
 
   for (const user of instagramUsers) {
     console.log(user.username);
   }
 }
-printObjectProperties();
-printUsersForIn();
-printUsersForOf();
+// printObjectProperties();
+// printUsersForIn();
+// printUsersForOf();
 
+console.log("-");
 // ------------------------------------------------------------------
 
-// function objectValuesEntries(){
+function showObjectMethods() {
+  const instagramUsers = getInstagramUsers();
+  // const values = Object.values(instagramUsers[0]);
+  // console.log(values);
 
-// }
+  console.log("Keys:");
+  console.log(Object.keys(instagramUsers[0]));
+  console.log("Values:");
+  console.log(Object.values(instagramUsers[1]));
+  console.log("Entries:");
+  console.log(Object.entries(instagramUsers));
+}
+showObjectMethods();
+
+console.log("-");
+
+function forEachFunction() {
+  const instagramUsers = getInstagramUsers();
+
+  // key.
+  const instagramKeys = Object.keys(instagramUsers);
+  instagramKeys.forEach((user) => {
+    console.log(user); // key only.
+    console.log(instagramUsers[user]); // key-value pair.
+  });
+
+  // value.
+  const instagramValue = Object.values(instagramUsers);
+  instagramValue.forEach((value) => {
+    console.log(value);
+  });
+
+  // entries.
+  Object.entries(instagramUsers).forEach((entry) => {
+    console.log(entry);
+    // let key = entry[0];
+    // let value = entry[1];
+    // console.log("Key:", key);
+    // console.log("Value:", value);
+  });
+}
+forEachFunction();

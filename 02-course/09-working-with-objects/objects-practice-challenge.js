@@ -61,4 +61,5 @@ friends.push({
   state: "Bihar",
   favoriteLanguage: "Bhojpuri",
 });
+// index[3] in array.
 console.log(friends[3]);
