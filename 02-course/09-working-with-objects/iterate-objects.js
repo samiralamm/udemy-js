@@ -15,7 +15,7 @@ function printObjectProperties() {
   }
 }
 
-// array only.
+// array.
 // reuse every time.
 function getInstagramUsers() {
   const instagramUsers = [
